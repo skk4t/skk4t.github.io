@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虎牙直播间官网_虎牙直播观看入口_虎牙游戏直播平台</title>
+<meta name="description" content="虎牙直播间官网提供热门游戏直播观看入口，覆盖英雄联盟、王者荣耀、绝地求生等专区，高清流畅、多线路切换，随时随地看精彩虎牙直播间。">
+<meta name="keywords" content="虎牙直播间官网,虎牙直播,游戏直播,直播间入口,电竞直播">
+<meta name="author" content="虎牙直播间官网">
+<meta property="og:title" content="虎牙直播间官网_虎牙直播观看入口_虎牙游戏直播平台">
+<meta property="og:description" content="虎牙直播间官网，聚合热门电竞与游戏直播间，高清流畅观看，发现你的专属主播。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff5a1f;
+  --brand-dark:#d63f0b;
+  --brand-soft:#fff1e9;
+  --ink:#1b2330;
+  --ink-soft:#4a5568;
+  --line:#e6e9ef;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(27,35,48,.08);
+  --shadow-lg:0 18px 48px rgba(27,35,48,.14);
+  --maxw:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+.container{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:.5rem;top:.5rem;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.25rem;min-height:4.25rem;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:.6rem;
+  background:linear-gradient(135deg,var(--brand),#ff9b57);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(255,90,31,.35);
+}
+.logo span.brand-text{color:var(--ink);}
+.logo span.brand-text em{font-style:normal;color:var(--brand);}
+.nav-toggle{
+  margin-left:auto;display:none;width:2.6rem;height:2.6rem;
+  border:1px solid var(--line);border-radius:.7rem;background:#fff;
+  align-items:center;justify-content:center;flex-direction:column;gap:.28rem;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(4.5px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-4.5px) rotate(-45deg);}
+.site-nav{margin-left:auto;}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:.6rem;
+  font-size:.93rem;color:var(--ink-soft);font-weight:500;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+.site-nav a.active{color:var(--brand-dark);background:var(--brand-soft);font-weight:700;}
+.header-cta{
+  margin-left:.5rem;padding:.55rem 1.1rem;border-radius:999px;
+  background:linear-gradient(135deg,var(--brand),#ff8440);color:#fff;
+  font-size:.9rem;font-weight:700;box-shadow:0 6px 16px rgba(255,90,31,.3);
+  transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,90,31,.4);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 15% -10%,#ffe6d8 0%,transparent 60%),
+             radial-gradient(900px 480px at 95% 0%,#e8efff 0%,transparent 55%),
+             linear-gradient(180deg,#ffffff 0%,#f7f8fb 100%);
+  padding:clamp(2.5rem,5vw,4.5rem) 0 clamp(2rem,4vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid #ffd9c4;color:var(--brand-dark);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(255,90,31,.12);
+}
+.hero-badge i{width:.5rem;height:.5rem;border-radius:50%;background:var(--brand);display:inline-block;animation:pulse 1.8s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.4;transform:scale(.75);}}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em;}
+h1 b{color:var(--brand);}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.5vw,1.08rem);max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#ff8a4c);color:#fff;box-shadow:0 10px 24px rgba(255,90,31,.32);}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(255,90,31,.42);}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink);box-shadow:var(--shadow);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-3px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line);}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;}
+.floating-card{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:.7rem;
+  font-size:.82rem;font-weight:700;animation:floaty 4s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+.floating-card .dot{width:.55rem;height:.55rem;border-radius:50%;background:#22c55e;flex:none;}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.section-head h2{font-size:clamp(1.5rem,2.9vw,2.1rem);margin:0 0 .6rem;letter-spacing:-.01em;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-dark);text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt-bg{background:#fff;border-block:1px solid var(--line);}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#ffd0b8;}
+.card-img{position:relative;overflow:hidden;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.07);}
+.card-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(27,35,48,.78);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.card-tag.live{background:rgba(239,68,68,.9);}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px solid var(--line);font-size:.8rem;color:var(--ink-soft);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .7rem;border-radius:999px;
+  background:var(--bg);border:1px solid var(--line);font-size:.8rem;font-weight:700;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;transform:scale(1.05);}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;font-weight:600;color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(255,90,31,.28);}
+.search-box{margin-left:auto;position:relative;}
+.search-box input{
+  width:min(16rem,60vw);padding:.52rem .95rem .52rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.88rem;background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(255,90,31,.14);outline:none;}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);
+  color:var(--ink-soft);font-size:1rem;
+}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.3rem;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.feature .ico{
+  width:2.7rem;height:2.7rem;border-radius:.85rem;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.85rem;font-weight:800;
+}
+.feature h3{font-size:1rem;margin:0 0 .4rem;}
+.feature p{font-size:.86rem;color:var(--ink-soft);margin:0;}
+
+/* article / text blocks */
+.prose-block{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.prose-block img{border-radius:20px;box-shadow:var(--shadow);}
+.prose-block h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .9rem;}
+.prose-block p{color:var(--ink-soft);margin:0 0 .9rem;}
+.prose-block ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem;}
+.prose-block li{margin-bottom:.45rem;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem 1.4rem;
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.1rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#ff9b57);color:#fff;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(255,90,31,.3);
+}
+.step h3{font-size:.98rem;margin:1rem 0 .4rem;}
+.step p{font-size:.85rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:52rem;}
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;}
+.faq summary{
+  list-style:none;cursor:pointer;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary:hover{background:var(--brand-soft);}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;transition:transform .25s;}
+.faq[open] summary::after{transform:rotate(45deg);}
+.faq .faq-body{padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.9rem;}
+
+/* CTA banner */
+.cta-banner{
+  background:linear-gradient(120deg,#1b2330 0%,#2b3549 55%,#3c2a22 100%);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);position:relative;overflow:hidden;
+}
+.cta-banner::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,90,31,.5),transparent 70%);
+}
+.cta-banner h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .7rem;position:relative;}
+.cta-banner p{color:#c9d2e0;max-width:40rem;position:relative;margin:0 0 1.5rem;}
+.cta-banner .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff;}
+.cta-banner .btn-ghost:hover{background:rgba(255,255,255,.2);border-color:#fff;color:#fff;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.85rem;position:relative;}
+
+/* comments */
+.comment-list{display:grid;gap:.9rem;margin-bottom:1rem;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;transition:box-shadow .2s;}
+.comment:hover{box-shadow:var(--shadow);}
+.comment-top{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem;}
+.avatar{width:2rem;height:2rem;border-radius:50%;background:linear-gradient(135deg,#ffb28a,#ff7a3d);display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;flex:none;}
+.comment-top strong{font-size:.9rem;}
+.comment-time{margin-left:auto;font-size:.76rem;color:#94a3b8;}
+.comment p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.comment-more{display:none;}
+.comment.expanded .comment-more{display:block;}
+.comment-toggle{margin-top:.5rem;font-size:.8rem;font-weight:700;color:var(--brand-dark);}
+.comment-toggle:hover{text-decoration:underline;}
+
+/* footer */
+.site-footer{background:#141a24;color:#aab4c4;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.footer-grid h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.86rem;}
+.footer-grid a:hover{color:var(--brand);}
+.footer-brand .logo{margin-bottom:.8rem;}
+.footer-brand .logo span.brand-text{color:#fff;}
+.footer-brand p{font-size:.86rem;line-height:1.8;max-width:22rem;margin:0;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(255,90,31,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;z-index:90;font-size:1.1rem;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2330;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;visibility:hidden;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .prose-block{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .nav-toggle{display:flex;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);padding:.6rem 1.25rem 1rem;display:none;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.15rem;}
+  .site-nav a{padding:.7rem .6rem;}
+  .header-cta{display:none;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+}
+@media (max-width:600px){
+  body{font-size:.96rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .floating-card{left:.4rem;bottom:.6rem;font-size:.75rem;}
+  .card-body h3{font-size:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="虎牙直播间官网首页">
+      <span class="logo-mark" aria-hidden="true">虎</span>
+      <span class="brand-text">虎牙<em>直播间官网</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门直播</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#scene">专区解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">观众社区</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#hot">进入直播间</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i>实时开播 · 多线路高清</span>
+        <h1>虎牙直播间官网，<b>一键进入</b>精彩游戏直播现场</h1>
+        <p class="hero-lead">想看的比赛、想追的主播、想学的操作，都汇聚在同一个虎牙直播间官网入口。从英雄联盟到王者荣耀，从射击竞技到主机休闲，高清画面与低延迟弹幕实时同步，让你不错过每一个关键团战与精彩操作瞬间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览热门直播间</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>热门直播间分类</span></div>
+          <div><strong>4K</strong><span>超清画质可选</span></div>
+          <div><strong>24h</strong><span>全天候在线开播</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=70" alt="观众在屏幕前观看虎牙直播间游戏直播的画面" loading="eager" width="1000" height="750">
+        <div class="floating-card"><span class="dot" aria-hidden="true"></span>正在直播 · 在线人数持续攀升</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hot live rooms -->
+  <section id="hot" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Live Rooms</span>
+        <h2>虎牙直播间官网热门推荐</h2>
+        <p>按分区筛选你感兴趣的电竞直播间，或直接在搜索框输入主播昵称、游戏名称与赛事关键词，页面会即时过滤结果，帮你更快找到正在开播的虎牙直播间。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="直播间筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="moba" aria-pressed="false">MOBA</button>
+        <button class="chip" data-filter="fps" aria-pressed="false">射击竞技</button>
+        <button class="chip" data-filter="host" aria-pressed="false">主机休闲</button>
+        <button class="chip" data-filter="talk" aria-pressed="false">杂谈娱乐</button>
+        <div class="search-box">
+          <label class="skip" for="roomSearch">搜索直播间</label>
+          <input type="search" id="roomSearch" placeholder="搜索主播 / 游戏 / 赛事" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-4" id="roomGrid">
+        <article class="card" data-cat="moba" data-key="峡谷之巅 上单 英雄联盟 排位 夜风">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=700&q=70" alt="英雄联盟直播间大屏团战画面" loading="lazy" width="700" height="438">
+            <span class="card-tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>夜风 · 峡谷之巅上单</h3>
+            <p>高分段对线教学与版本英雄强度解析，讲解细节拉满。</p>
+            <div class="card-meta">
+              <span>英雄联盟 · 12.4万热度</span>
+              <button class="like-btn" aria-pressed="false" data-count="3820"><span aria-hidden="true">♥</span><span class="num">3820</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="moba" data-key="星河 打野 王者荣耀 巅峰赛">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=70" alt="王者荣耀直播间手机对战画面特写" loading="lazy" width="700" height="438">
+            <span class="card-tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>星河 · 巅峰赛打野节奏</h3>
+            <p>野区路线规划、草丛视野控制，直播间弹幕实时答疑。</p>
+            <div class="card-meta">
+              <span>王者荣耀 · 9.8万热度</span>
+              <button class="like-btn" aria-pressed="false" data-count="2740"><span aria-hidden="true">♥</span><span class="num">2740</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fps" data-key="铁幕 绝地求生 四排 吃鸡 战术">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=70" alt="射击竞技直播间四排战术地图与装备界面" loading="lazy" width="700" height="438">
+            <span class="card-tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>铁幕 · 绝地求生四排</h3>
+            <p>圈内转移路线复盘与车队协同，决赛圈临场指挥示范。</p>
+            <div class="card-meta">
+              <span>绝地求生 · 7.2万热度</span>
+              <button class="like-btn" aria-pressed="false" data-count="2050"><span aria-hidden="true">♥</span><span class="num">2050</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fps" data-key="准星 无畏契约 战术 瞄准 训练">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="战术射击直播间瞄准训练与地图点位讲解" loading="lazy" width="700" height="438">
+            <span class="card-tag">即将开播</span>
+          </div>
+          <div class="card-body">
+            <h3>准星 · 无畏契约点位教学</h3>
+            <p>拆解常见地图爆点与站位，配合弹幕互动做实战演练。</p>
+            <div class="card-meta">
+              <span>无畏契约 · 5.6万热度</span>
+              <button class="like-btn" aria-pressed="false" data-count="1590"><span aria-hidden="true">♥</span><span class="num">1590</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="host" data-key="木子 主机 通关 剧情 开放世界">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="主机游戏直播间手柄与开放世界剧情画面" loading="lazy" width="700" height="438">
+            <span class="card-tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>木子 · 开放世界剧情通关</h3>
+            <p>慢节奏叙事体验，边玩边讲剧情脉络与隐藏支线彩蛋。</p>
+            <div class="card-meta">
+              <span>主机游戏 · 4.1万热度</span>
+              <button class="like-btn" aria-pressed="false" data-count="1130"><span aria-hidden="true">♥</span><span class="num">1130</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="host" data-key="糖豆 竞速 赛车 技巧 漂移">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="竞速游戏直播间赛车漂移过弯画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">即将开播</span>
+          </div>
+          <div class="card-body">
+            <h3>糖豆 · 竞速漂移技巧</h3>
+            <p>赛道跑法拆解与成绩挑战，观众可实时点歌式投票选车。</p>
+            <div class="card-meta">
+              <span>竞速游戏 · 3.3万热度</span>
+              <button class="like-btn" aria-pressed="false" data-count="860"><span aria-hidden="true">♥</span><span class="num">860</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk" data-key="小满 杂谈 赛事 复盘 解说 评论">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="电竞杂谈直播间赛事复盘画面与数据面板" loading="lazy" width="700" height="438">
+            <span class="card-tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>小满 · 赛事复盘杂谈</h3>
+            <p>赛后数据解读、选手状态点评，陪观众聊透每一场对局。</p>
+            <div class="card-meta">
+              <span>杂谈娱乐 · 2.9万热度</span>
+              <button class="like-btn" aria-pressed="false" data-count="720"><span aria-hidden="true">♥</span><span class="num">720</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk" data-key="阿澈 音乐 歌单 晚间 陪伴">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70" alt="晚间音乐陪伴直播间耳机与调音台画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">即将开播</span>
+          </div>
+          <div class="card-body">
+            <h3>阿澈 · 晚间音乐陪伴</h3>
+            <p>游戏间隙的歌单分享与点歌互动，给深夜观众一份放松。</p>
+            <div class="card-meta">
+              <span>音乐娱乐 · 2.1万热度</span>
+              <button class="like-btn" aria-pressed="false" data-count="540"><span aria-hidden="true">♥</span><span class="num">540</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的虎牙直播间，换个游戏名或主播昵称再试试。</div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why Choose Us</span>
+        <h2>为什么观众愿意每天回到这个虎牙直播间官网入口</h2>
+        <p>观看体验的好坏，往往决定了一场直播能否久留人。虎牙直播间官网从画质、延迟、线路到弹幕互动逐层优化，让打开网页就等于坐到了观众席第一排。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>高清流畅画面</h3>
+          <p>依据网络状况自动匹配清晰度，支持多档画质手动切换，团战人群密集时也能保持画面稳定。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⇄</div>
+          <h3>多线路智能切换</h3>
+          <p>同一虎牙直播间提供多条接入线路，出现卡顿可立即切换，备用线路随时待命。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>实时弹幕互动</h3>
+          <p>弹幕、礼物、点赞与上墙消息同步呈现，跨设备观看也能感受到现场气氛。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☰</div>
+          <h3>分区清晰易找</h3>
+          <p>按游戏品类与娱乐类型划分直播间，配合站内搜索，几步之内锁定正在开播的主播。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How To Watch</span>
+        <h2>四步进入虎牙直播间官网并开始观看</h2>
+        <p>无需复杂设置，从选择分区到开启弹幕，整个流程只需一两分钟。下面按顺序说明每一步的关键点，帮助新观众快速上手。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择游戏分区</h3>
+          <p>在热门推荐区点击 MOBA、射击竞技或主机休闲等标签，页面即时筛出对应虎牙直播间。</p>
+        </div>
+        <div class="step">
+          <h3>搜索目标主播</h3>
+          <p>在搜索框输入主播昵称或赛事名称，输入即刻过滤，无需按回车等待页面刷新。</p>
+        </div>
+        <div class="step">
+          <h3>挑选清晰度与线路</h3>
+          <p>进入直播间后按网络情况调整画质与线路，弱网环境建议优先选择标清并关闭弹幕渲染。</p>
+        </div>
+        <div class="step">
+          <h3>参与互动并收藏</h3>
+          <p>开启弹幕发送评论、点赞示好，把常看的直播间加入收藏，下次回来直达开播现场。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene analysis -->
+  <section id="scene">
+    <div class="container">
+      <div class="prose-block">
+        <div>
+          <span class="eyebrow">Zone Insight</span>
+          <h2>专区解析：不同游戏直播间的观看重点</h2>
+          <p>虎牙直播间官网覆盖的品类相当宽，不同专区的观众诉求也有明显差别。竞技对抗类直播间看重操作细节与节奏判断，观众常在弹幕里追问英雄出装、野区路线与团战站位；射击类直播间更关注视野控制、枪法与残局处理，复盘价值高；主机与休闲类直播间则以剧情体验和陪伴感为核心，节奏舒缓但停留时间长。</p>
+          <p>了解这些差异后，选直播间的思路就清晰了：想学技术，就找长期讲解高分段对局的虎牙直播间；想放松，就挑语速平缓、互动频繁的主播。官方入口把分区、标签与搜索放在同一屏，让观众不必反复跳转。</p>
+          <ul>
+            <li>竞技专区：重视复盘讲解与版本英雄强度对比</li>
+            <li>射击专区：关注准星定位、爆点拆解与团队沟通</li>
+            <li>主机专区：偏好完整流程与隐藏内容发掘</li>
+            <li>娱乐专区：看重陪伴氛围与点歌、聊天互动</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=900&q=70" alt="观众佩戴耳机在电脑前观看电竞直播的专区解析场景" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于虎牙直播间官网的常见问题</h2>
+        <p>观众在查找入口、切换线路与参与互动时最常遇到的问题，都整理在这里，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>如何判断一个虎牙直播间是否正在开播？</summary>
+          <div class="faq-body">热门推荐卡片左上角会显示「直播中」或「即将开播」标记，直播中的直播间热度数字会持续变化。点击卡片可查看更完整的开播状态与分区信息，避免进入后才发现主播离线。</div>
+        </details>
+        <details class="faq">
+          <summary>观看虎牙直播间时画面卡顿怎么办？</summary>
+          <div class="faq-body">先在播放器内把清晰度下调一档，再切换接入线路；如果仍不流畅，可暂时关闭弹幕渲染，减少浏览器同时处理的动态内容。网络波动明显时，稍等片刻后刷新页面通常能缓解。</div>
+        </details>
+        <details class="faq">
+          <summary>手机端打开虎牙直播间官网需要注意什么？</summary>
+          <div class="faq-body">建议使用较新版本的系统浏览器，横竖屏切换时页面会自动重排布局。公共网络环境下尽量选择标清画质，既节省流量也能降低延迟；观看时可开启勿扰，避免弹幕过度刷屏影响体验。</div>
+        </details>
+        <details class="faq">
+          <summary>如何快速找到喜欢的主播的虎牙直播间？</summary>
+          <div class="faq-body">使用本页搜索框输入主播昵称或常玩游戏的名称，列表会即时过滤出匹配的直播间。若主播经常更换游戏分区，可在昵称前后补充关键词，例如「打野」「复盘」等标签词，缩小搜索范围。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么部分直播间只显示「即将开播」？</summary>
+          <div class="faq-body">主播有固定开播时段，非开播时间会保留直播间入口并标注预告状态。你可以先关注该主播，等开播时再通过站内入口直接回到虎牙直播间，无需重新搜索。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section id="community">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>观众社区：看直播的人也在聊什么</h2>
+        <p>虎牙直播间的乐趣不止于画面本身，还在于弹幕与社区里的交流。下面是近期观众围绕直播体验、赛事复盘和直播间氛围留下的讨论节选。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <div class="comment-list">
+            <div class="comment">
+              <div class="comment-top">
+                <span class="avatar" aria-hidden="true">陈</span>
+                <strong>陈同学</strong>
+                <span class="comment-time">12 月 1 日</span>
+              </div>
+              <p>最近追的几个峡谷高分段直播间都在虎牙，画质切换很顺手，弹幕节奏也舒服。</p>
+              <div class="comment-more">
+                <p>尤其是复盘环节，主播会把关键时间点的走位和视野从头讲一遍，重看一遍收益很大，比单纯看精彩集锦实用得多。</p>
+              </div>
+              <button class="comment-toggle" type="button">展开完整内容</button>
+            </div>
+            <div class="comment">
+              <div class="comment-top">
+                <span class="avatar" aria-hidden="true">林</span>
+                <strong>林间雨</strong>
+                <span class="comment-time">11 月 28 日</span>
+              </div>
+              <p>射击专区的点位教学做得细，准星位置和预瞄角度讲得很清楚，收藏了好几场。</p>
+              <div class="comment-more">
+                <p>希望后续能多一些低段位玩家的专属拆解，把复杂操作拆成两三个可复制的动作，练习起来更容易上手。</p>
+              </div>
+              <button class="comment-toggle" type="button">展开完整内容</button>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="comment-list">
+            <div class="comment">
+              <div class="comment-top">
+                <span class="avatar" aria-hidden="true">周</span>
+                <strong>周末玩家</strong>
+                <span class="comment-time">11 月 25 日</span>
+              </div>
+              <p>晚上开着的音乐陪伴直播间很治愈，打游戏累了就放旁边当背景音。</p>
+              <div class="comment-more">
+                <p>点歌互动也很有意思，主播念昵称的方式挺亲切。只是希望线路切换入口能更醒目一点，弱网的时候我找了半天。</p>
+              </div>
+              <button class="comment-toggle" type="button">展开完整内容</button>
+            </div>
+            <div class="comment">
+              <div class="comment-top">
+                <span class="avatar" aria-hidden="true">许</span>
+                <strong>许言</strong>
+                <span class="comment-time">11 月 20 日</span>
+              </div>
+              <p>赛事复盘类直播间很适合通勤路上听，信息密度高，一场说完一个赛点。</p>
+              <div class="comment-more">
+                <p>如果能附上关键数据面板的时间戳，回看时定位会更方便。整体来说，这样的虎牙直播间在内容深度上确实做得不错。</p>
+              </div>
+              <button class="comment-toggle" type="button">展开完整内容</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-banner">
+        <h2>把常看的百来个虎牙直播间，装进一个入口</h2>
+        <p>不论你是想学技术的进阶玩家，还是只想在夜里找一场好直播陪伴的普通观众，都可以从这个虎牙直播间官网入口开始。收藏喜欢的直播间、开启弹幕互动、随时切换清晰度，把观看变成一种日常习惯。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#hot">前往热门直播间</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="虎牙直播间官网页脚">
+          <span class="logo-mark" aria-hidden="true">虎</span>
+          <span class="brand-text">虎牙<em>直播间官网</em></span>
+        </a>
+        <p>聚集热门电竞与游戏直播间的观看入口，提供清晰分区、智能线路与实时弹幕互动。所有内容均围绕虎牙直播间体验展开，方便观众快速找到正在开播的主播。</p>
+      </div>
+      <div>
+        <h3>直播专区</h3>
+        <ul>
+          <li><a href="#hot">MOBA 直播间</a></li>
+          <li><a href="#hot">射击竞技直播间</a></li>
+          <li><a href="#hot">主机休闲直播间</a></li>
+          <li><a href="#hot">杂谈娱乐直播间</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">观看步骤指南</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#features">平台功能说明</a></li>
+          <li><a href="#scene">专区观看重点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观众互动</h3>
+        <ul>
+          <li><a href="#community">观众社区讨论</a></li>
+          <li><a href="#hot">热门直播间推荐</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#community">收藏常看主播</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虎牙直播间官网 · 游戏直播观看入口</span>
+      <span>页面内容为直播间导航与观看说明，直播画质受本地网络环境影响</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "虎牙直播间官网",
+  "url": "https://huyazhibo.example.com/",
+  "description": "虎牙直播间官网提供热门游戏直播观看入口，覆盖英雄联盟、王者荣耀、绝地求生等专区，支持多线路高清观看与实时弹幕互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "虎牙直播间官网"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    siteNav.classList.toggle('open', !open);
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ siteNav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roomGrid .card'));
+  var searchInput = document.getElementById('roomSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var numEl = btn.querySelector('.num');
+      btn.setAttribute('aria-pressed', String(!on));
+      numEl.textContent = on ? base : base + 1;
+    });
+  });
+
+  /* Comment expand */
+  document.querySelectorAll('.comment-toggle').forEach(function(t){
+    t.addEventListener('click', function(){
+      var c = t.closest('.comment');
+      var expanded = c.classList.toggle('expanded');
+      t.textContent = expanded ? '收起内容' : '展开完整内容';
+    });
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给朋友一起看直播'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Active nav highlight */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        links.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ obs.observe(s); });
+})();
+</script>
+</body>
+</html>
