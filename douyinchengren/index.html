@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音絾人版_抖音絾人版下载体验_抖音絾人版功能解析</title>
+<meta name="description" content="抖音絾人版品牌官方站点，梳理抖音絾人版下载、版本体验、功能亮点、内容生态与常见问题，帮助用户了解抖音絾人版使用场景与更新动态。">
+<meta name="keywords" content="抖音絾人版,抖音絾人版下载,抖音絾人版功能,抖音絾人版体验,抖音絾人版版本">
+<meta name="theme-color" content="#14213d">
+<link rel="canonical" href="https://www.douyin-renren-ban.example/">
+<style>
+:root{
+  --brand:#f2456b;
+  --brand-dark:#c71f48;
+  --ink:#14213d;
+  --ink-2:#3a4560;
+  --muted:#6b7590;
+  --line:#e6e9f2;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --accent:#2bb3a3;
+  --shadow:0 10px 30px rgba(20,33,61,.08);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#ff8a5b);display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 6px 16px rgba(242,69,107,.35)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{padding:.45rem .7rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);transition:.25s}
+nav.main a:hover,nav.main a:focus-visible{background:#fdeef2;color:var(--brand-dark)}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .7rem;line-height:1}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#14213d 0%,#1f2f57 45%,#2a3f6e 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:620px;max-height:620px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(242,69,107,.55),transparent 62%);filter:blur(10px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 4rem}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#ffe3ea;padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ff8aa5}
+.hero p.lead{color:#cdd6ea;font-size:1.02rem;max-width:36em;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border:none;border-radius:999px;padding:.72rem 1.35rem;font-weight:700;transition:.25s;font-size:.96rem}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#ff7a5c);color:#fff;box-shadow:0 10px 24px rgba(242,69,107,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(242,69,107,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-figure{border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(-1.2deg)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:.75rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.8rem;color:#b9c4dd}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:46em;margin-bottom:1.9rem}
+.sec-tag{color:var(--brand-dark);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.4rem 0 .5rem;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0}
+h2,h3{text-wrap:balance}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s}
+.card:hover{transform:translateY(-5px);border-color:#f7c7d3;box-shadow:0 18px 40px rgba(20,33,61,.12)}
+.card .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#fdeef2;color:var(--brand-dark);font-weight:800;margin-bottom:.8rem}
+.card h3{margin:.2rem 0 .45rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* feature highlight visual */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.4rem,2.5vw,1.9rem);margin:0 0 .8rem}
+.split p{color:var(--ink-2)}
+.checks{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checks li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.checks li::before{content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:#e6f7f4;color:#12877b;display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.15rem}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{width:100%;padding:.72rem 1rem;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:.95rem;color:var(--ink)}
+.search-box input::placeholder{color:#9aa3bb}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.88rem;color:var(--ink-2);transition:.22s}
+.chip:hover{border-color:#f6b9c8;color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hint{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news{display:grid;grid-template-columns:180px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.28s}
+.news:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,33,61,.12)}
+.news img{width:100%;height:100%;min-height:130px;object-fit:cover}
+.news .body{padding:1rem 1.2rem 1rem 0}
+.news h3{margin:.1rem 0 .35rem;font-size:1.06rem}
+.news time{font-size:.8rem;color:var(--brand-dark);font-weight:700}
+.news p{margin:.4rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.news .meta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.7rem;font-size:.82rem;color:var(--muted)}
+.news .meta span{background:#f3f5fb;border-radius:999px;padding:.12rem .6rem}
+
+/* interaction bar */
+.act{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.act button{background:#f3f5fb;border:1px solid transparent;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;color:var(--ink-2);transition:.22s;display:inline-flex;align-items:center;gap:.35rem}
+.act button:hover{background:#e9edf8}
+.act button.liked{background:#ffe9ef;color:var(--brand-dark);border-color:#f7c0cf}
+.act button.saved{background:#e6f7f4;color:#0f7a6f;border-color:#b7e6df}
+.act button[aria-pressed="true"] .cnt{font-weight:800}
+
+/* faq */
+.faq{display:grid;gap:.75rem}
+details.qa{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;box-shadow:var(--shadow)}
+details.qa summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";color:var(--brand-dark);font-weight:800;font-size:1.15rem;transition:.2s}
+details.qa[open] summary::after{content:"–"}
+details.qa p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;border-left:2px dashed #dfe3ef;padding-left:1.3rem;margin-left:.4rem}
+.tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.tl-item::before{content:"";position:absolute;left:-1.72rem;top:1.2rem;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #fdeef2}
+.tl-item b{color:var(--brand-dark)}
+.tl-item p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f3f5fb;color:var(--ink);font-weight:800}
+tbody tr:hover{background:#fafbff}
+td:first-child{font-weight:700}
+
+/* cta */
+.cta{background:linear-gradient(135deg,#14213d,#2a3f6e);color:#fff;border-radius:26px;padding:2.4rem;display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;box-shadow:0 24px 50px rgba(20,33,61,.28)}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.cta p{color:#c8d2e8;margin:0 0 1.2rem}
+.cta .form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{flex:1 1 200px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff}
+.cta input::placeholder{color:#a9b6d3}
+.cta-art{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:1rem;text-align:center}
+.cta-art img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+
+/* footer */
+footer.site{background:#101a30;color:#aeb9d2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+footer.site a:hover{color:#ff9db4}
+footer .brand-line{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.6rem}
+footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;box-shadow:0 10px 24px rgba(242,69,107,.4);display:grid;place-items:center;font-size:1.1rem;opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;box-shadow:0 12px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.8rem 0 3rem}
+  .hero-figure{transform:none;max-width:620px}
+  .grid.g3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(20,33,61,.1);display:none;padding:.6rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.3rem}
+  nav.main a{display:block}
+  .burger{display:block}
+  .grid.g3,.grid.g2,.split{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .news img{min-height:180px}
+  .news .body{padding:0 1rem 1.1rem}
+  section{padding:2.5rem 0}
+  .stat-row{grid-template-columns:1fr 1fr}
+  footer.site .cols{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stat-row{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="抖音絾人版 首页">
+      <span class="dot" aria-hidden="true">抖</span>抖音絾人版
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">版本概览</a></li>
+        <li><a href="#features">核心体验</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">抖音絾人版 · 品牌官网</span>
+        <h1 id="hero-title">抖音絾人版，让每一次滑动都抵达<em>更清晰的表达</em></h1>
+        <p class="lead">抖音絾人版围绕内容清晰度、创作效率与观看节奏重新组织体验：更干净的播放界面、更顺手的剪辑入口、更有层次的推荐逻辑，让日常记录与热点追踪都变得从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">查看核心体验</a>
+          <a class="btn btn-ghost" href="#news">浏览最新动态</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>3.2 倍</b><span>创作入口触达速度提升</span></div>
+          <div class="stat"><b>42 个</b><span>已开放的优化能力</span></div>
+          <div class="stat"><b>16 城</b><span>线下体验站持续开放</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=80" alt="手机屏幕上的抖音絾人版竖屏视频播放界面示意" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">版本概览</span>
+        <h2 id="intro-title">抖音絾人版是什么：一个更克制、更顺手的短视频客户端</h2>
+        <p>抖音絾人版并非简单的换肤版本，而是针对高频使用者的观看习惯与创作流程做过系统梳理。它把「看」「找」「做」「发」四件事拆得更清楚，减少无关干扰，让注意力留在内容本身。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">观</div>
+          <h3>观看层：干净而不冷清</h3>
+          <p>播放区默认隐藏冗余浮层，双击收藏、长按快进、单指上滑切集等手势保持原生手感。深色模式重新调配了对比度，长时间刷视频时眼睛负担更小，夜间观看也无需额外调整亮度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">创</div>
+          <h3>创作层：从灵感到发布更短</h3>
+          <p>抖音絾人版把模板、字幕、转场与配乐收进同一抽屉，常用素材置顶。拍摄后可直接调整节奏点，字幕支持整段批量修改，草稿自动同步，创作链路比常规流程少了三次跳转。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">寻</div>
+          <h3>发现层：话题、合集与同城</h3>
+          <p>推荐页对合集和系列内容做了聚合显示，长剧集不必反复翻找。同城页支持按街区与时段筛选，探店、演出、市集一类的本地信息更容易被准确触达，也方便本地创作者沉淀稳定观众。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">核心体验</span>
+        <h2 id="features-title">抖音絾人版的四项关键能力</h2>
+        <p>围绕真实使用场景做减法，是抖音絾人版近几轮迭代的主线。以下能力已在各端同步开放，可在设置页中按需开关。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2.4rem">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="创作者在桌前使用抖音絾人版进行短视频剪辑的场景" loading="lazy">
+        </figure>
+        <div>
+          <h2>一、播放界面精简，信息与画面各归其位</h2>
+          <p>抖音絾人版把评论区、点赞与分享收进可折叠的侧栏，主画面保留完整视野。滑动过程中，界面仅在必要时刻提示操作，减少误触，也让画面里的小字、字幕与商品信息更容易看清。</p>
+          <ul class="checks">
+            <li>侧栏可单指唤出，松手即合，不打断观看节奏</li>
+            <li>长按快进速度分三档，面板细内容也能跟得上</li>
+            <li>横屏播放自动贴合比例，字幕位置更贴近视线</li>
+            <li>低亮度环境自动切换柔和配色，避免刺眼白底</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split" style="direction:rtl">
+        <figure style="margin:0;direction:ltr">
+          <img src="https://images.unsplash.com/photo-1487505982428-2ab6b1b6b8e1?auto=format&fit=crop&w=1200&q=80" alt="抖音絾人版剪辑工具面板中的模板与字幕设置" loading="lazy">
+        </figure>
+        <div style="direction:ltr">
+          <h2>二、创作工具集中，常用素材一步可达</h2>
+          <p>抖音絾人版将剪辑工具按使用频率重新排序，模板、字幕、音乐与画质调节集中在同一层。新手可以从「一键成片」起步，熟练者则能直接用节奏点与自由轨道做精细调整。</p>
+          <ul class="checks">
+            <li>草稿云端同步，换设备继续剪不丢进度</li>
+            <li>字幕批量改样式，字号与描边一次生效</li>
+            <li>配乐可自动对齐节拍，卡点更省时间</li>
+            <li>导出前预览体积预估，避免反复压缩</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:2.4rem">
+        <article class="card">
+          <div class="ico" aria-hidden="true">播</div>
+          <h3>三、播放节奏可控，推荐不再盲目</h3>
+          <p>在抖音絾人版中，用户可以对推荐方向做轻度引导，例如减少某类话题、增加技能类内容。算法会在接下来数次滑动中给出反馈，同时保留「回到大众推荐」的一键入口，避免兴趣被锁死。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">护</div>
+          <h3>四、观看时长与提醒更友好</h3>
+          <p>抖音絾人版提供连续观看提醒与夜间静音时段。提醒以轻提示呈现，不强制中断播放；静音时段内系统提示音自动降低，适合睡前浏览与书桌前短时放松。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">更新动态</span>
+        <h2 id="news-title">抖音絾人版近期资讯与功能进展</h2>
+        <p>以下内容汇总抖音絾人版近期的版本变化、功能说明与用户体验反馈，可按关键词筛选查看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="newsSearch" placeholder="搜索动态，如「字幕」「草稿」「同城」" aria-label="搜索抖音絾人版动态" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="动态分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="版本" aria-pressed="false">版本</button>
+          <button class="chip" data-cat="创作" aria-pressed="false">创作</button>
+          <button class="chip" data-cat="体验" aria-pressed="false">体验</button>
+        </div>
+      </div>
+      <p class="hint" id="newsHint" role="status">共 6 条内容，点击分类或输入关键词进行筛选。</p>
+
+      <div class="news-list" id="newsList">
+        <article class="news" data-cat="版本" data-text="抖音絾人版 正式版 播放界面 侧栏 折叠 精简">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="抖音絾人版新版播放界面侧栏折叠效果展示" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-26">2026-11-26</time>
+            <h3>抖音絾人版发布新一轮播放界面优化</h3>
+            <p>本次更新重点调整了侧栏呼出逻辑与横屏贴合方式。测试反馈显示，误触率下降明显，字幕与画面小字更容易被看清，长视频观看的停留时长也有提升。</p>
+            <div class="meta"><span>版本</span><span>播放体验</span><span>已上线</span></div>
+            <div class="act">
+              <button class="like" data-n="128" aria-pressed="false">♡ 点赞 <span class="cnt">128</span></button>
+              <button class="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="创作" data-text="抖音絾人版 字幕 批量修改 草稿 云端同步 剪辑">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="抖音絾人版字幕批量修改与草稿同步功能界面" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-18">2026-11-18</time>
+            <h3>字幕批量修改与草稿同步进入常态开放</h3>
+            <p>抖音絾人版的字幕工具支持整段样式统一调整，描边、阴影与字号可一次生效。草稿同步覆盖更多网络环境，弱网下切换设备也能找回最新剪辑进度。</p>
+            <div class="meta"><span>创作</span><span>字幕工具</span><span>常态开放</span></div>
+            <div class="act">
+              <button class="like" data-n="96" aria-pressed="false">♡ 点赞 <span class="cnt">96</span></button>
+              <button class="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="体验" data-text="抖音絾人版 夜间模式 观看提醒 静音时段 护眼">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="抖音絾人版夜间模式下的柔和配色播放画面" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-09">2026-11-09</time>
+            <h3>夜间模式配色重调，观看提醒更轻</h3>
+            <p>抖音絾人版对深色主题的亮度层次做了重排，降低纯白文字比例。连续观看提醒改为顶部轻提示形式，可临时忽略，不影响正在播放的内容。</p>
+            <div class="meta"><span>体验</span><span>夜间模式</span><span>用户反馈优化</span></div>
+            <div class="act">
+              <button class="like" data-n="143" aria-pressed="false">♡ 点赞 <span class="cnt">143</span></button>
+              <button class="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="体验" data-text="抖音絾人版 同城 街区 时段 探店 本地内容">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80" alt="城市街区傍晚的本地生活场景与同城内容推荐" loading="lazy">
+          <div class="body">
+            <time datetime="2026-10-30">2026-10-30</time>
+            <h3>同城页支持街区与时段筛选</h3>
+            <p>抖音絾人版的同城频道新增按街区与时段查看的入口，本地探店、市集与演出信息可更精确匹配。创作者也能看到内容在本地人群中的完播表现。</p>
+            <div class="meta"><span>体验</span><span>同城</span><span>本地生活</span></div>
+            <div class="act">
+              <button class="like" data-n="87" aria-pressed="false">♡ 点赞 <span class="cnt">87</span></button>
+              <button class="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="创作" data-text="抖音絾人版 节拍 卡点 配乐 自动对齐 导出体积">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80" alt="耳机与音乐配乐自动卡点对齐的创作场景" loading="lazy">
+          <div class="body">
+            <time datetime="2026-10-21">2026-10-21</time>
+            <h3>配乐自动对齐节拍，导出体积预估上线</h3>
+            <p>抖音絾人版的节奏工具可自动识别音乐节拍点，减少手动对齐的重复操作。导出前提供体积与清晰度预估，帮助创作者在画质与上传速度间做取舍。</p>
+            <div class="meta"><span>创作</span><span>配乐</span><span>导出工具</span></div>
+            <div class="act">
+              <button class="like" data-n="112" aria-pressed="false">♡ 点赞 <span class="cnt">112</span></button>
+              <button class="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="版本" data-text="抖音絾人版 推荐引导 话题 减少 反馈 兴趣引导">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="数字化信息流与个性化推荐引导示意图" loading="lazy">
+          <div class="body">
+            <time datetime="2026-10-08">2026-10-08</time>
+            <h3>推荐方向可轻度引导，保留一键回归入口</h3>
+            <p>抖音絾人版在推荐页新增兴趣引导条，可声明减少某类内容或增加技能类内容。系统会在后续若干次滑动中给出反馈，并始终保留回归大众推荐的路径。</p>
+            <div class="meta"><span>版本</span><span>推荐算法</span><span>可控体验</span></div>
+            <div class="act">
+              <button class="like" data-n="74" aria-pressed="false">♡ 点赞 <span class="cnt">74</span></button>
+              <button class="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">使用指南</span>
+        <h2 id="guide-title">从首次打开到熟练使用：抖音絾人版上手路径</h2>
+        <p>抖音絾人版的操作习惯与日常版本接近，但几处入口位置有所调整。按下面四个阶段熟悉一次，基本可以覆盖九成以上日常场景。</p>
+      </div>
+
+      <div class="grid g2" style="margin-bottom:2rem">
+        <div>
+          <div class="timeline">
+            <div class="tl-item">
+              <b>第一步 · 完成基础偏好</b>
+              <p>首次进入抖音絾人版会给出话题偏好选择，可选兴趣方向、常看时长与是否开启夜间柔和配色。该设置可随时在「我的—体验设置」中修改。</p>
+            </div>
+            <div class="tl-item">
+              <b>第二步 · 熟悉手势与侧栏</b>
+              <p>单指上滑切换内容，双击收藏，长按唤出速度面板。侧栏可从屏幕右缘轻拉呼出，松手闭合。横屏时顶部工具条会自动收拢，避免遮挡画面。</p>
+            </div>
+            <div class="tl-item">
+              <b>第三步 · 建立自己的素材库</b>
+              <p>收藏的模板、配乐与字幕样式会进入素材抽屉，常用项自动置顶。抖音絾人版还会记录最近使用的转场，方便同一系列内容保持一致的视觉风格。</p>
+            </div>
+            <div class="tl-item">
+              <b>第四步 · 发布前做一次检查</b>
+              <p>导出前可查看体积与清晰度预估，字幕位置是否遮挡主体、背景音量是否压过解说，都能在预览页直接调整，减少反复重新导出的时间成本。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <figure style="margin:0 0 1.2rem">
+            <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1200&q=80" alt="用户在户外使用抖音絾人版记录生活片段" loading="lazy" style="border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%">
+          </figure>
+          <div class="table-wrap">
+            <table>
+              <caption class="hint" style="padding:.7rem 1rem;text-align:left">抖音絾人版常见操作对照表</caption>
+              <thead>
+                <tr><th scope="col">想做的事</th><th scope="col">操作位置</th><th scope="col">说明</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>快速找模板</td><td>创作页素材抽屉</td><td>常用模板自动置顶</td></tr>
+                <tr><td>改字幕样式</td><td>剪辑页字幕栏</td><td>支持整段批量生效</td></tr>
+                <tr><td>切换观看模式</td><td>播放页设置</td><td>深色与柔和配色可选</td></tr>
+                <tr><td>回归大众推荐</td><td>推荐页引导条</td><td>一键清除兴趣引导</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec-head" style="margin-bottom:1.1rem">
+        <h3>版本对比：抖音絾人版与常规使用的差异</h3>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">对比项</th><th scope="col">抖音絾人版</th><th scope="col">常规设置</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>播放界面浮层</td><td>默认折叠，侧栏按需唤出</td><td>常驻显示更多入口</td></tr>
+            <tr><td>创作工具层级</td><td>按频率排序，常用置顶</td><td>按功能分类展开</td></tr>
+            <tr><td>推荐引导</td><td>支持轻度声明与一键回归</td><td>以行为反馈为主</td></tr>
+            <tr><td>观看提醒</td><td>顶部轻提示，可临时忽略</td><td>弹窗提示为主</td></tr>
+            <tr><td>夜间配色</td><td>多层次低亮度方案</td><td>标准深色方案</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2 id="faq-title">关于抖音絾人版的常见疑问</h2>
+        <p>汇总用户在使用抖音絾人版过程中最常问到的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>抖音絾人版和日常使用的版本能同时安装吗？</summary>
+          <p>可以。抖音絾人版采用独立包名与独立数据目录，与日常版本并存不会互相覆盖。两者的收藏与草稿分别存储，需要注意不要混用同一账号的素材库结构。</p>
+        </details>
+        <details class="qa">
+          <summary>抖音絾人版是否会影响内容发布的数据表现？</summary>
+          <p>发布链路与内容分发规则一致，抖音絾人版只是改变了操作路径与界面呈现。创作者在后台看到的数据维度不变，完播率、互动与热度的计算方式也与常规一致。</p>
+        </details>
+        <details class="qa">
+          <summary>抖音絾人版推荐引导设置后如何恢复默认？</summary>
+          <p>在推荐页顶部的引导条中选择「清除引导」，或在「我的—体验设置—兴趣引导」中点一次重置即可。恢复后系统会按常规行为反馈重新校准推荐方向。</p>
+        </details>
+        <details class="qa">
+          <summary>抖音絾人版的夜间模式会自动开启吗？</summary>
+          <p>可设置为跟随系统、按时间段自动开启，或手动常开。若开启静音时段，系统提示音会同步降低，应用内提示改为低频震动，不影响正常播放与拍摄。</p>
+        </details>
+        <details class="qa">
+          <summary>抖音絾人版的草稿同步在弱网下可靠吗？</summary>
+          <p>抖音絾人版采用分段上传与断点续传策略，弱网环境会先保存本地进度并在网络恢复后补齐。若长时间离线，建议在剪辑完成后手动确认一次同步状态。</p>
+        </details>
+        <details class="qa">
+          <summary>遇到播放卡顿或素材加载慢该怎么办？</summary>
+          <p>可先在设置中检查缓存占用并清理过期缓存，再尝试切换清晰度档位。若问题集中在某个合集内容，多为素材源加载波动，稍后重试即可。抖音絾人版的播放器日志可在反馈入口一并提交。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">加入抖音絾人版体验社群</h2>
+          <p>订阅后每月收到一次版本简报，内容包括功能进展、使用技巧与体验活动信息。我们也会邀请部分用户参与新功能的灰度测试。</p>
+          <form class="form" id="subForm" novalidate>
+            <label for="subEmail" class="skip">邮箱地址</label>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" required>
+            <button class="btn btn-primary" type="submit">提交订阅</button>
+          </form>
+          <p class="hint" id="subMsg" role="status" style="color:#c8d2e8;margin-top:.7rem"></p>
+        </div>
+        <div class="cta-art">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80" alt="用户在社群活动中交流抖音絾人版使用体验" loading="lazy">
+          <p style="margin:.8rem 0 0;font-size:.88rem;color:#c8d2e8">线下体验站 · 每月更新场次</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brand-line"><span class="dot" aria-hidden="true" style="width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,#f2456b,#ff8a5b);display:grid;place-items:center;font-size:.8rem">抖</span>抖音絾人版</div>
+        <p style="margin:0;font-size:.9rem;max-width:26em">抖音絾人版官方网站，持续记录版本变化、功能说明与使用经验，帮助每一位用户更顺手地观看与创作。</p>
+      </div>
+      <div>
+        <h3>了解版本</h3>
+        <ul>
+          <li><a href="#intro">版本概览</a></li>
+          <li><a href="#features">核心体验</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入社群</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷操作</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#news" id="footerCopy">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 抖音絾人版 品牌官网 · 内容仅供了解与参考</span>
+      <span>页面更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    highlightNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var current = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    links.forEach(function(a, i){
+      if(i === current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  highlightNav();
+
+  /* 资讯筛选：分类 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('newsSearch');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .news'));
+  var hint = document.getElementById('newsHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var text = (item.getAttribute('data-text') + ' ' + item.textContent).toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okQ = !q || text.indexOf(q) > -1;
+      var show = okCat && okQ;
+      item.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    hint.textContent = shown === 0
+      ? '没有匹配的内容，请更换关键词或切换分类。'
+      : '已筛选出 ' + shown + ' 条内容' + (q ? '，关键词：' + searchInput.value.trim() : '') + '。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('#newsList .act').forEach(function(bar){
+    var likeBtn = bar.querySelector('.like');
+    var saveBtn = bar.querySelector('.save');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-n'), 10);
+      likeBtn.addEventListener('click', function(){
+        var on = likeBtn.classList.toggle('liked');
+        likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        likeBtn.querySelector('.cnt').textContent = on ? base + 1 : base;
+        likeBtn.firstChild.nodeValue = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        toast(on ? '已加入收藏，可在素材抽屉查看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('footerCopy');
+  copyBtn.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('本页链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，版本简报将发送至 ' + val + '。';
+    toast('订阅成功，感谢关注抖音絾人版');
+    subForm.reset();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.douyin-renren-ban.example/#website",
+      "name": "抖音絾人版",
+      "url": "https://www.douyin-renren-ban.example/",
+      "inLanguage": "zh-CN",
+      "description": "抖音絾人版品牌官方站点，梳理抖音絾人版下载、版本体验、功能亮点、内容生态与常见问题。"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.douyin-renren-ban.example/#org",
+      "name": "抖音絾人版",
+      "url": "https://www.douyin-renren-ban.example/",
+      "logo": "https://www.douyin-renren-ban.example/logo.png",
+      "description": "抖音絾人版围绕播放清晰度、创作效率与观看节奏持续优化体验的短视频客户端。",
+      "sameAs": [
+        "https://www.douyin-renren-ban.example/about"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.douyin-renren-ban.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "抖音絾人版和日常使用的版本能同时安装吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。抖音絾人版采用独立包名与独立数据目录，与日常版本并存不会互相覆盖，收藏与草稿分别存储。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "抖音絾人版是否会影响内容发布的数据表现？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "发布链路与内容分发规则一致，抖音絾人版只改变操作路径与界面呈现，完播率、互动与热度的计算方式与常规一致。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "抖音絾人版推荐引导设置后如何恢复默认？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在推荐页顶部的引导条中选择清除引导，或在体验设置中的兴趣引导处重置即可。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
